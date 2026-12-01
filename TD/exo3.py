@@ -36,3 +36,16 @@ liste.append(40)
 print(liste3)
 liste.extend([50, 60])
 print(liste3)
+liste.insert(2, 25)
+print(liste)
+
+liste4 = [10, 20, 30, 40, 50, 60]
+print(liste4)
+liste4.remove(20)
+print(liste4)
+el_sup = liste4.pop(3)
+print(el_sup)
+print(liste4)
+
+liste4.clear()
+print(liste4)
