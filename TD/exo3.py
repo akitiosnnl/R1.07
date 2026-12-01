@@ -29,3 +29,10 @@ liste2 = [1, 4, 6, 3, 1, 9, 4, 3, 1]
 print(f'Nb de 1 : {liste2.count(1)}')
 print(f'Nb de 4 : {liste2.count(4)}')
 print(f'Nb de 2 : {liste2.count(2)}')
+
+liste3 = [10, 20, 30]
+print(liste3)
+liste.append(40)
+print(liste3)
+liste.extend([50, 60])
+print(liste3)
